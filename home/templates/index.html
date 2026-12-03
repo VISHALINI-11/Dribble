@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dribbble Clone</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <nav>
+    <div class="logo">dribbble</div>
+    <div class="links">
+      <a href="#">Inspiration</a><a href="#">Find Work</a>
+      <a href="#">Learn Design</a><a href="#">Go Pro</a>
+      <a href="#">Sign In</a><a href="#" class="btn">Sign Up</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Discover the world's top designers</h1>
+    <input type="text" placeholder="Search for inspiration...">
+  </header>
+
+  <section class="grid">
+    {% for s in shots %}
+    <div class="shot">
+      <img src="{{ s.img }}" alt="shot">
+      <div class="info"><span>{{ s.designer }}</span><span>❤ {{ s.likes }}</span></div>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="cta">
+    <h2>Find your next design inspiration</h2>
+    <a href="#" class="btn">Join Dribbble</a>
+  </section>
+
+  <footer>Name: VISHALINI A | Register No: 26018289</footer>
+</body>
+</html>
