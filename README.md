@@ -1,5 +1,5 @@
 # Dribble
-Case Study: Dribble Clone
+## Case Study: Dribble Clone
 
 Date:03-12-2026
 
